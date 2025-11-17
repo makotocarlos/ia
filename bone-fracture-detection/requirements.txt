@@ -1,0 +1,10 @@
+numpy
+opencv-python
+tensorflow
+flask
+streamlit
+Pillow
+scikit-learn
+matplotlib
+requests
+beautifulsoup4
